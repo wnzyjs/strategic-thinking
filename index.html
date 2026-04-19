@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>战略思维方式 Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span class="brand-text">Strategic Mindset</span>
+        </div>
+        <div class="topbar-note">战略不是预测未来，而是设计未来。</div>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy panel glass">
+          <p class="eyebrow">战略思维方式 Dashboard</p>
+          <h1>从看见全局，到做出关键选择</h1>
+          <p class="hero-text">
+            战略思维是一种在复杂环境中识别关键变量、判断长期方向、配置有限资源并形成差异化优势的思考方式。
+            它关注“为什么做、先做什么、放弃什么，以及如何赢”。
+          </p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="nextQuoteBtn">切换一句战略名言</button>
+            <a class="ghost-btn" href="#toolkit">查看战略工具箱</a>
+          </div>
+        </section>
+
+        <section class="hero-stats panel">
+          <div class="stat-card accent-amber">
+            <span class="stat-label">核心目标</span>
+            <strong>方向清晰</strong>
+            <p>明确长期意图与组织北极星。</p>
+          </div>
+          <div class="stat-card accent-cyan">
+            <span class="stat-label">关键动作</span>
+            <strong>聚焦取舍</strong>
+            <p>不是做更多，而是做最重要的少数。</p>
+          </div>
+          <div class="stat-card accent-red">
+            <span class="stat-label">思维优势</span>
+            <strong>系统洞察</strong>
+            <p>从局部问题看见结构性机会与风险。</p>
+          </div>
+          <div class="stat-card accent-green">
+            <span class="stat-label">最终结果</span>
+            <strong>持续赢面</strong>
+            <p>建立长期竞争力，而非一次性胜利。</p>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <section class="panel wide-panel highlight-panel">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">战略思维的底层逻辑</p>
+            <h2>战略思维方式的五个核心维度</h2>
+          </div>
+          <span class="badge">Think Long. Choose Hard.</span>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <h3>全局视角</h3>
+            <p>从行业、组织、用户、资源与竞争格局多层面看问题，不被单点信息绑架。</p>
+          </article>
+          <article class="pillar-card">
+            <h3>长期主义</h3>
+            <p>既重视当下执行，也始终围绕三年、五年甚至更长时间的目标进行布局。</p>
+          </article>
+          <article class="pillar-card">
+            <h3>资源配置</h3>
+            <p>把有限的人、财、时间投入到最能形成优势的地方，避免平均用力。</p>
+          </article>
+          <article class="pillar-card">
+            <h3>动态应变</h3>
+            <p>战略不是一张静态计划表，而是根据环境变化持续校准的决策系统。</p>
+          </article>
+          <article class="pillar-card">
+            <h3>差异化竞争</h3>
+            <p>真正的战略，不是跟随，而是找到自己独特的赢法与不可替代的位置。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">战略流程</p>
+              <h2>战略制定六步法</h2>
+            </div>
+          </div>
+          <ol class="timeline">
+            <li><strong>洞察环境</strong><span>分析趋势、用户、竞争者、政策与技术变化。</span></li>
+            <li><strong>识别关键问题</strong><span>找到真正限制增长或影响胜负的核心矛盾。</span></li>
+            <li><strong>明确目标</strong><span>设定可引导行动的战略目标与成功标准。</span></li>
+            <li><strong>做出取舍</strong><span>决定做什么、不做什么、先做什么、后做什么。</span></li>
+            <li><strong>配置资源</strong><span>围绕关键战场整合组织、流程、人才与预算。</span></li>
+            <li><strong>复盘迭代</strong><span>通过数据、反馈与结果持续修正战略假设。</span></li>
+          </ol>
+        </article>
+
+        <article class="panel quote-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">思想火花</p>
+              <h2>名人名言</h2>
+            </div>
+            <span class="mini-tag" id="quoteIndex">01 / 06</span>
+          </div>
+          <blockquote id="quoteText">
+            “战略的本质是选择不做什么。”
+          </blockquote>
+          <p class="quote-author" id="quoteAuthor">彼得·德鲁克</p>
+          <div class="quote-dots" id="quoteDots" aria-label="quote navigation"></div>
+        </article>
+
+        <article class="panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">经典工具</p>
+              <h2>常见战略分析模型</h2>
+            </div>
+          </div>
+          <div class="model-list">
+            <div class="model-item">
+              <span>SWOT</span>
+              <p>从优势、劣势、机会、威胁四个维度建立判断。</p>
+            </div>
+            <div class="model-item">
+              <span>PEST</span>
+              <p>从政治、经济、社会、技术环境看外部趋势。</p>
+            </div>
+            <div class="model-item">
+              <span>波特五力</span>
+              <p>判断行业竞争结构与利润空间的可持续性。</p>
+            </div>
+            <div class="model-item">
+              <span>BCG 矩阵</span>
+              <p>评估不同业务单元的投入优先级与组合平衡。</p>
+            </div>
+            <div class="model-item">
+              <span>蓝海战略</span>
+              <p>避开红海竞争，创造新需求与新市场空间。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">战略判断</p>
+              <h2>高手常问的五个问题</h2>
+            </div>
+          </div>
+          <ul class="question-list">
+            <li>我们真正要赢的战场是什么？</li>
+            <li>谁是关键用户，他们最在意什么？</li>
+            <li>什么变化正在重塑规则？</li>
+            <li>我们有哪些独特资源和能力？</li>
+            <li>如果只能做一件事，最应该押注哪里？</li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">能力地图</p>
+              <h2>战略型人才画像</h2>
+            </div>
+          </div>
+          <div class="meter-list">
+            <div class="meter-row">
+              <span>趋势洞察</span>
+              <div class="meter"><i style="width: 92%;"></i></div>
+            </div>
+            <div class="meter-row">
+              <span>问题拆解</span>
+              <div class="meter"><i style="width: 87%;"></i></div>
+            </div>
+            <div class="meter-row">
+              <span>决策取舍</span>
+              <div class="meter"><i style="width: 90%;"></i></div>
+            </div>
+            <div class="meter-row">
+              <span>系统整合</span>
+              <div class="meter"><i style="width: 84%;"></i></div>
+            </div>
+            <div class="meter-row">
+              <span>复盘迭代</span>
+              <div class="meter"><i style="width: 88%;"></i></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">常见误区</p>
+              <h2>不是所有规划都叫战略</h2>
+            </div>
+          </div>
+          <div class="mistake-list">
+            <div class="mistake-item">
+              <strong>误区 01</strong>
+              <p>把愿景口号当成战略，没有落到具体选择与资源配置。</p>
+            </div>
+            <div class="mistake-item">
+              <strong>误区 02</strong>
+              <p>什么都想做，结果没有真正聚焦，战略失去力量。</p>
+            </div>
+            <div class="mistake-item">
+              <strong>误区 03</strong>
+              <p>只看内部能力，不看外部变化，最终与环境脱节。</p>
+            </div>
+            <div class="mistake-item">
+              <strong>误区 04</strong>
+              <p>把年度计划等同于战略，忽视长期结构性布局。</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel wide-panel matrix-panel">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">战略应用</p>
+            <h2>战略思维可以用于哪些场景</h2>
+          </div>
+        </div>
+        <div class="scenario-grid">
+          <article class="scenario-card">
+            <h3>企业经营</h3>
+            <p>布局市场、产品、品牌、组织与增长路径。</p>
+          </article>
+          <article class="scenario-card">
+            <h3>个人发展</h3>
+            <p>规划职业赛道、核心能力与长期竞争优势。</p>
+          </article>
+          <article class="scenario-card">
+            <h3>团队管理</h3>
+            <p>形成目标共识、优先级排序与协同机制。</p>
+          </article>
+          <article class="scenario-card">
+            <h3>投资决策</h3>
+            <p>判断长期趋势、赛道空间与风险收益结构。</p>
+          </article>
+          <article class="scenario-card">
+            <h3>创新转型</h3>
+            <p>识别旧模式天花板，寻找新曲线与新机会。</p>
+          </article>
+          <article class="scenario-card">
+            <h3>危机应对</h3>
+            <p>在不确定中保核心、稳现金、抓反转时机。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-grid lower-grid" id="toolkit">
+        <article class="panel toolkit-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">战略工具箱</p>
+              <h2>一页式战略检查清单</h2>
+            </div>
+          </div>
+          <div class="checklist">
+            <label><input type="checkbox"> 我是否看清了外部趋势与竞争格局？</label>
+            <label><input type="checkbox"> 我是否定义了清晰的长期目标？</label>
+            <label><input type="checkbox"> 我是否做出了必要取舍？</label>
+            <label><input type="checkbox"> 我是否把资源放在关键突破点？</label>
+            <label><input type="checkbox"> 我是否有清晰的阶段性验证指标？</label>
+            <label><input type="checkbox"> 我是否预设了风险与备选方案？</label>
+          </div>
+        </article>
+
+        <article class="panel callout-panel">
+          <p class="eyebrow">战略心法</p>
+          <h2>好的战略，通常有三个特点</h2>
+          <div class="callout-points">
+            <div>
+              <strong>看得远</strong>
+              <p>能识别趋势，不只回应眼前问题。</p>
+            </div>
+            <div>
+              <strong>抓得准</strong>
+              <p>能抓住最关键矛盾，不被噪音干扰。</p>
+            </div>
+            <div>
+              <strong>做得狠</strong>
+              <p>能坚定取舍，把资源压到真正重要的地方。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel reading-panel">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">延展学习</p>
+              <h2>建议进一步了解的主题</h2>
+            </div>
+          </div>
+          <ul class="reading-list">
+            <li>竞争战略与竞争优势</li>
+            <li>系统思维与复杂系统</li>
+            <li>第一性原理与反脆弱</li>
+            <li>组织能力建设与变革管理</li>
+            <li>用户洞察与产品战略</li>
+            <li>长期主义与复利决策</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
